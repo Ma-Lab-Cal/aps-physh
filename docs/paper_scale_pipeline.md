@@ -1,5 +1,7 @@
 # Paper-scale pipeline
 
+> This note describes the pipeline of the independent labeling by Gemini 2.5 Flash Lite Preview (`runs/independent_gemini/`, Supplemental Material Sec. S3) and the model selection behind it. The labels of the paper in `runs/labels.jsonl.gz` were produced with Claude Sonnet 5.5 as described in `labeling/README.md`.
+
 How the paper-scale classification was run and how the public scripts relate to it.
 
 ## Classification setup
@@ -49,4 +51,4 @@ The public scripts run the same method on user-provided data:
 
 ## Released data scope
 
-The five classification runs are in `runs/` as gzipped JSONL. Each row carries only `doi`, `title`, `predicted_disciplines`, and `predicted_concepts`. Abstracts, full text, and other APS-copyrighted content are not redistributed; DOIs and titles are released with APS permission. See `runs/README.md` and `NOTICE`.
+The five classification runs are in `runs/independent_gemini/` as gzipped JSONL. Each row carries only `doi`, `title`, `predicted_disciplines`, and `predicted_concepts`. Abstracts, full text, and other APS-copyrighted content are not redistributed; DOIs and titles are released with APS permission. See `runs/README.md` and `NOTICE`.

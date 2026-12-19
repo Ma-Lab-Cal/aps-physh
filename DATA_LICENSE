@@ -1,8 +1,9 @@
 Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-The data files distributed under `runs/`, the ground-truth JSONL file
-distributed under `benchmark/`, and the UMAP coordinate file distributed
-under `embedding/` are licensed under the
+The data files distributed under `runs/`, `validation/`, `corpus/`, and
+`figure_data/`, the ground-truth JSONL file distributed under `benchmark/`,
+and the UMAP coordinate file distributed under `embedding/` are licensed
+under the
 Creative Commons Attribution 4.0 International License. To view a copy of
 this license, visit https://creativecommons.org/licenses/by/4.0/ or send a
 letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
@@ -38,7 +39,7 @@ metadata. See `CITATION.cff` and `NOTICE`.
 Scope
 -----
 
-The CC BY 4.0 terms apply only to the files in `runs/`,
-`benchmark/ground_truth.jsonl.gz`, and
+The CC BY 4.0 terms apply only to the files in `runs/`, `validation/`,
+`corpus/`, and `figure_data/`, to `benchmark/ground_truth.jsonl.gz`, and to
 `embedding/umap_default_coordinates.csv.gz`. Source code and other repository
 contents are covered by the MIT License in `LICENSE`.

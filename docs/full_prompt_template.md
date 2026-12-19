@@ -1,5 +1,7 @@
 # Full PhySH prompt template
 
+> This note describes the pipeline of the independent labeling by Gemini 2.5 Flash Lite Preview (`runs/independent_gemini/`, Supplemental Material Sec. S3) and the model selection behind it. The labels of the paper in `runs/labels.jsonl.gz` were produced with Claude Sonnet 5.5 as described in `labeling/README.md`.
+
 Prompt template from the paper appendix. In the production run, `{exemplars_json}` was replaced by a batch of 1,000 curated PhySH-labeled examples, `{valid_disciplines_json}` and `{valid_concepts_json}` by the complete canonical PhySH label lists, and `{items_json}` by a batch of 50 papers to label.
 
 ```text

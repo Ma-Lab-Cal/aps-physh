@@ -1,5 +1,7 @@
 # Benchmarking and Semantic Similarity Metrics
 
+> This note describes the pipeline of the independent labeling by Gemini 2.5 Flash Lite Preview (`runs/independent_gemini/`, Supplemental Material Sec. S3) and the model selection behind it. The labels of the paper in `runs/labels.jsonl.gz` were produced with Claude Sonnet 5.5 as described in `labeling/README.md`.
+
 Evaluation procedure for model selection and labeling-parameter optimization (Fig. 3), corresponding to Appendix B of "A Unified Subject Map for 130 Years of Physics."
 
 ## Benchmark data
@@ -97,4 +99,4 @@ The grid search in Fig. 3(b,c) varied in-context example count and papers per ba
 - Top-p: 0.95.
 - Top-k: 1.
 
-The full archive was then labeled in five independent runs with resampled example sets. Released runs are in `runs/run_1.jsonl.gz` through `run_5.jsonl.gz`.
+The full archive was then labeled in five independent runs with resampled example sets. Released runs are in `runs/independent_gemini/run_1.jsonl.gz` through `run_5.jsonl.gz`.
